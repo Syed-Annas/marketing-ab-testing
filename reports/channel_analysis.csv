@@ -1,0 +1,10 @@
+channel,segment,customers,conversions,conversion_rate,revenue_per_customer
+Multichannel,Mens E-Mail,2577,44.0,1.707,1.825
+Multichannel,No E-Mail,2606,18.0,0.691,0.616
+Multichannel,Womens E-Mail,2579,36.0,1.396,1.773
+Phone,Mens E-Mail,9240,100.0,1.082,1.209
+Phone,No E-Mail,9327,50.0,0.536,0.644
+Phone,Womens E-Mail,9454,67.0,0.709,0.877
+Web,Mens E-Mail,9490,123.0,1.296,1.522
+Web,No E-Mail,9373,54.0,0.576,0.671
+Web,Womens E-Mail,9354,86.0,0.919,1.088

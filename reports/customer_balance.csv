@@ -1,0 +1,4 @@
+segment,customers,avg_recency,avg_history,mens_pct,womens_pct,newbie_pct
+No E-Mail,21306,5.75,240.883,55.32,54.76,50.2
+Womens E-Mail,21387,5.768,242.537,54.89,55.01,50.32
+Mens E-Mail,21307,5.774,242.836,55.09,55.14,50.15
